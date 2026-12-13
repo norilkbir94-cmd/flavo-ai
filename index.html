@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>FLAVO AI</title>
+<title>UnReaL AI</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0c">
 <link rel="manifest" href="manifest.webmanifest">
@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <style>
-:root{--bg:#0a0a0c;--panel:#15161b;--line:#2a2b33;--red:#ff2a3d;--tx:#ececf1;--mut:#8b8d99;--me:#2a1217;box-sizing:border-box}
+:root{--bg:#0a0a0c;--panel:#15161b;--line:#2a2b33;--red:#7c5cff;--tx:#ececf1;--mut:#8b8d99;--me:#1a1630;box-sizing:border-box}
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
 body{background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
@@ -26,14 +26,14 @@ header h1 span{color:var(--red)}
 .ib.on{color:var(--red)}
 #log{flex:1;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:14px;scroll-behavior:smooth}
 .hero{margin:auto;text-align:center;max-width:420px}
-.hero img{width:92px;height:92px;border-radius:22px;box-shadow:0 0 48px #ff2a3d44}
+.hero img{width:92px;height:92px;border-radius:22px;box-shadow:0 0 48px #7c5cff44}
 .hero h2{margin:18px 0 6px;font-size:26px}
 .hero p{color:var(--mut)}
 .sug{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
 .sug button{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--mut)}
 .sug button:hover{border-color:var(--red);color:var(--tx)}
 .m{max-width:88%;padding:10px 14px;border-radius:14px;overflow-wrap:anywhere}
-.m.u{align-self:flex-start;background:var(--me);border:1px solid #4a1b24}
+.m.u{align-self:flex-start;background:var(--me);border:1px solid #34295e}
 .m.a{align-self:flex-end;background:var(--panel);border:1px solid var(--line);max-width:96%}
 .m img.th{max-width:180px;max-height:180px;border-radius:8px;display:block;margin-bottom:8px}
 .m p{margin:.4em 0}.m p:first-child{margin-top:0}.m p:last-child{margin-bottom:0}
@@ -85,7 +85,7 @@ textarea{flex:1;background:none;border:0;color:var(--tx);font:inherit;resize:non
 <body>
 <header>
   <button class="ib" id="menu" aria-label="المحادثات"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <h1>FLAVO <span>AI</span></h1>
+  <h1>UnReaL <span>AI</span></h1>
   <button class="ib" id="new" aria-label="محادثة جديدة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
   <button class="ib" id="gear" aria-label="الإعدادات"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></button>
 </header>
@@ -97,7 +97,7 @@ textarea{flex:1;background:none;border:0;color:var(--tx);font:inherit;resize:non
   <div class="row">
     <button class="ib" id="clip" aria-label="إرفاق صورة أو ملف"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12l-8.5 8.5a5 5 0 01-7-7L14 5a3.5 3.5 0 015 5l-8.5 8.5a2 2 0 01-3-3L15 8"/></svg></button>
     <button class="ib" id="web" aria-label="البحث في الإنترنت" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></button>
-    <textarea id="in" rows="1" placeholder="اسأل FLAVO AI أي شيء…" dir="auto"></textarea>
+    <textarea id="in" rows="1" placeholder="اسأل UnReaL AI أي شيء…" dir="auto"></textarea>
     <button class="ib" id="mic" aria-label="إدخال صوتي"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
     <button id="send" aria-label="إرسال"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3 11l17-8-6 18-3-7z" transform="scale(-1 1) translate(-24 0)"/></svg></button>
   </div>
@@ -108,9 +108,11 @@ textarea{flex:1;background:none;border:0;color:var(--tx);font:inherit;resize:non
 
 <div id="set"><div class="sheet">
   <h3>الإعدادات</h3>
-  <label for="key">مفتاح Claude API</label>
-  <input id="key" type="password" dir="ltr" placeholder="sk-ant-…" autocomplete="off">
-  <p class="hint">يُحفظ المفتاح على هاتفك فقط ولا يُرسل إلا إلى api.anthropic.com. احصل عليه من console.anthropic.com.</p>
+  <label for="prov">المزوّد</label>
+  <select id="prov"><option value="gemini">Gemini (مجاني)</option><option value="claude">Claude (مدفوع)</option></select>
+  <label for="key">مفتاح API</label>
+  <input id="key" type="password" dir="ltr" autocomplete="off">
+  <p class="hint" id="khint"></p>
   <label for="model">النموذج</label>
   <input id="model" dir="ltr">
   <label for="sys">تعليمات مخصصة (اختياري)</label>
@@ -123,9 +125,10 @@ textarea{flex:1;background:none;border:0;color:var(--tx);font:inherit;resize:non
 <script>
 const $=id=>document.getElementById(id);
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let cfg=Object.assign({key:"",model:"claude-sonnet-5-5",sys:"",auto:false},store.get("flavo_cfg",{}));
+let cfg=Object.assign({prov:"gemini",keys:{gemini:"",claude:""},models:{gemini:"gemini-3.5-flash",claude:"claude-sonnet-5-5"},sys:"",auto:false},store.get("flavo_cfg",{}));
+let sp=cfg.prov;
 let chats=store.get("flavo_chats",[]),cur=null,pending=[],useWeb=false,busy=false;
-const SYSTEM="أنت FLAVO AI، مساعد ذكاء اصطناعي ذكي وودود. أجب بنفس لغة المستخدم، وبوضوح وإيجاز، واستخدم قوائم وكتل كود عند الحاجة. "+"";
+const SYSTEM="أنت UnReaL AI، مساعد ذكاء اصطناعي ذكي وودود. أجب بنفس لغة المستخدم، وبوضوح وإيجاز، واستخدم قوائم وكتل كود عند الحاجة. "+"";
 const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 
 function md(t){
@@ -156,7 +159,7 @@ function render(){
   const log=$("log");log.innerHTML="";
   const ch=curChat();
   if(!ch||!ch.msgs.length){
-    log.innerHTML=`<div class="hero"><img src="logo.svg" alt="FLAVO AI"><h2>أهلاً، أنا FLAVO AI</h2><p>اسألني، ارفع صورة أو ملفًا، تحدّث بصوتك، أو فعّل البحث في الإنترنت.</p><div class="sug"><button>لخّص لي نصًا</button><button>اشرح لي فكرة بسيطة</button><button>ساعدني في كتابة كود</button><button>ترجم إلى الإنجليزية</button></div></div>`;
+    log.innerHTML=`<div class="hero"><img src="logo.svg" alt="UnReaL AI"><h2>أهلاً، أنا UnReaL AI</h2><p>اسألني، ارفع صورة أو ملفًا، تحدّث بصوتك، أو فعّل البحث في الإنترنت.</p><div class="sug"><button>لخّص لي نصًا</button><button>اشرح لي فكرة بسيطة</button><button>ساعدني في كتابة كود</button><button>ترجم إلى الإنجليزية</button></div></div>`;
     log.querySelectorAll(".sug button").forEach(b=>b.onclick=()=>{$("in").value=b.textContent+": ";$("in").focus()});
     return;
   }
@@ -241,7 +244,7 @@ async function send(){
   if(busy)return;
   const text=$("in").value.trim();
   if(!text&&!pending.length)return;
-  if(!cfg.key){$("set").classList.add("open");return}
+  if(!cfg.keys[cfg.prov]){$("set").classList.add("open");return}
   let ch=curChat();
   if(!ch){ch={id:Date.now().toString(36),title:(text||"محادثة").slice(0,40),msgs:[]};chats.unshift(ch);cur=ch.id}
   const files=pending;pending=[];renderAtt();$("in").value="";grow();
@@ -275,11 +278,35 @@ function toApi(m,last){
   c.push({type:"text",text:m.text});
   return{role:"user",content:c};
 }
-async function ask(ch){
+function toGem(m,last){
+  if(m.role==="assistant")return{role:"model",parts:[{text:m.text}]};
+  const p=[];
+  if(last){
+    (m.imgs||[]).forEach(u=>p.push({inlineData:{mimeType:u.slice(5,u.indexOf(";")),data:u.split(",")[1]}}));
+    (m.files||[]).forEach(f=>{
+      if(f.kind==="pdf"&&f.url)p.push({inlineData:{mimeType:"application/pdf",data:f.url.split(",")[1]}});
+      else if(f.text)p.push({text:`[ملف: ${f.name}]\n${f.text}`});
+    });
+  }
+  p.push({text:m.text});
+  return{role:"user",parts:p};
+}
+async function askGemini(ch){
+  const contents=ch.msgs.slice(-20).map((m,i,a)=>toGem(m,i===a.length-1));
+  const body={systemInstruction:{parts:[{text:SYSTEM+cfg.sys}]},contents};
+  if(useWeb)body.tools=[{google_search:{}}];
+  const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cfg.models.gemini)}:generateContent`,{method:"POST",headers:{"content-type":"application/json","x-goog-api-key":cfg.keys.gemini},body:JSON.stringify(body)});
+  const j=await r.json();
+  if(!r.ok)throw new Error((j.error&&j.error.message)||r.status);
+  const c=j.candidates&&j.candidates[0],p=(c&&c.content&&c.content.parts)||[];
+  return p.map(x=>x.text||"").join("")||"(لا يوجد رد)";
+}
+function ask(ch){return cfg.prov==="gemini"?askGemini(ch):askClaude(ch)}
+async function askClaude(ch){
   const msgs=ch.msgs.slice(-20).map((m,i,a)=>toApi(m,i===a.length-1));
-  const body={model:cfg.model,max_tokens:2048,system:SYSTEM+cfg.sys,messages:msgs};
+  const body={model:cfg.models.claude,max_tokens:2048,system:SYSTEM+cfg.sys,messages:msgs};
   if(useWeb)body.tools=[{type:"web_search_20250305",name:"web_search",max_uses:3}];
-  const r=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"content-type":"application/json","x-api-key":cfg.key,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},body:JSON.stringify(body)});
+  const r=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"content-type":"application/json","x-api-key":cfg.keys.claude,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},body:JSON.stringify(body)});
   const j=await r.json();
   if(!r.ok)throw new Error((j.error&&j.error.message)||r.status);
   const t=j.content.filter(b=>b.type==="text").map(b=>b.text).join("");
@@ -290,13 +317,16 @@ async function ask(ch){
 $("menu").onclick=()=>{renderList();$("side").classList.add("open")};
 $("side").onclick=e=>{if(e.target.id==="side")e.currentTarget.classList.remove("open")};
 $("new").onclick=newChat;
-$("gear").onclick=()=>{$("key").value=cfg.key;$("model").value=cfg.model;$("sys").value=cfg.sys;$("auto").checked=cfg.auto;$("set").classList.add("open")};
+function fill(){$("prov").value=sp;$("key").value=cfg.keys[sp];$("model").value=cfg.models[sp];$("khint").textContent=sp==="gemini"?"مجاني وبدون بطاقة: احصل عليه من aistudio.google.com/apikey. يُحفظ على هاتفك فقط.":"مدفوع: احصل عليه من console.anthropic.com. يُحفظ على هاتفك فقط."}
+function stash(){cfg.keys[sp]=$("key").value.trim();cfg.models[sp]=$("model").value.trim()||(sp==="gemini"?"gemini-3.5-flash":"claude-sonnet-5-5")}
+$("prov").onchange=()=>{stash();sp=$("prov").value;fill()};
+$("gear").onclick=()=>{sp=cfg.prov;fill();$("sys").value=cfg.sys;$("auto").checked=cfg.auto;$("set").classList.add("open")};
 $("set").onclick=e=>{if(e.target.id==="set")e.currentTarget.classList.remove("open")};
-$("save").onclick=()=>{cfg={key:$("key").value.trim(),model:$("model").value.trim()||"claude-sonnet-5-5",sys:$("sys").value,auto:$("auto").checked};store.set("flavo_cfg",cfg);$("set").classList.remove("open")};
+$("save").onclick=()=>{stash();cfg.prov=sp;cfg.sys=$("sys").value;cfg.auto=$("auto").checked;store.set("flavo_cfg",cfg);$("set").classList.remove("open")};
 $("clr").onclick=()=>{if(confirm("حذف كل المحادثات؟")){chats=[];cur=null;save();render();$("set").classList.remove("open")}};
 
-render();
-if(!cfg.key)setTimeout(()=>$("set").classList.add("open"),400);
+fill();render();
+if(!cfg.keys[cfg.prov])setTimeout(()=>$("set").classList.add("open"),400);
 if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 </script>
 </body>
